@@ -238,9 +238,6 @@ def visualizar_juegos():
 
         print(f"|{codigo}|{titulo}|{plataforma}|{genero}|{precio}|{precio}|{stock}|")
 
-def opcion6():
-    visualizar_juegos()
-
 
 while True:
     print("========== MENÚ PRINCIPAL ==========")
